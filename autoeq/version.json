@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "autoeq": {
+  "commit": "7ae0f56d53074872b028649617a22bbb4232feb7",
+  "source": "https://github.com/jaakkopasanen/AutoEq"
+ },
+ "built": "2026-12-01",
+ "licence": "Names, paths and hashes of AutoEq's files only. Each measurement is its measurer's; PGGB names the owner beside it.",
+ "files": {
+  "index.json": {
+   "size": 1386109,
+   "sha256": "41dd804bd47aaaf871999e0e9e4f0575a277d6125908a20a9c7a23004917ea80"
+  },
+  "sources.txt": {
+   "size": 88,
+   "sha256": "b0c52d3a3b8e623cbb159bcf5c7c44713c635cc2a7d3163399b5b8f217730728"
+  }
+ }
+}

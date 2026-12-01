@@ -1,0 +1,3 @@
+# PGGB's AutoEq sources: every one but Rtings. "-<source>" drops one at once.
+*
+-Rtings
